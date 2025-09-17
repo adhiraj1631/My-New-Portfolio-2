@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adhiraj Ghosal - ML Engineer & Data Scientist</title>
+    <meta name="description" content="21-year-old ML Engineer & Data Scientist from KIIT University, specializing in AI solutions and data-driven innovation">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        /* Placeholder styles for missing images */
+        .project-img-placeholder {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #00d4ff, #8b5cf6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            border-radius: 8px 8px 0 0;
+        }
+        
+        /* Ensure project images fit properly */
+        .project-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        /* Keep profile image static - no animations */
+        .profile-image {
+            animation: none !important;
+            transform: none !important;
+            opacity: 1 !important;
+            position: static !important;
+        }
+        
+        .profile-container {
+            animation: none !important;
+            transform: none !important;
+            opacity: 1 !important;
+            position: static !important;
+        }
+        
+        .hero-image {
+            animation: none !important;
+            transform: none !important;
+            opacity: 1 !important;
+            position: static !important;
+        }
+        
+        /* Ensure hero container layout is stable */
+        .hero-container {
+            opacity: 1 !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Animated Background -->
+    <div class="particles-bg" id="particlesBg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">AG</div>
+                <span>Adhiraj Ghosal</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#demos" class="nav-link">Demos</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <a href="assets/resume/Adhiraj_Ghosal_Resume.pdf" target="_blank" class="resume-btn">
+                    <i class="fas fa-download"></i>
+                    Resume
+                </a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-greeting typewriter-line" id="greeting">Hi, I'm</div>
+                <h1 class="hero-name typewriter-line" id="name">Adhiraj Ghosal</h1>
+                <div class="hero-role typewriter-line" id="role">Problem Solver</div>
+                <p class="hero-description typewriter-line" id="description">
+                    A passionate <strong>21-year-old ML Engineer & Data Scientist</strong>, transforming data into 
+                    <span style="color: var(--accent-cyan);">intelligent solutions</span> and building the future with AI.
+                </p>
+                <div class="hero-buttons" id="buttons">
+                    <a href="#projects" class="btn-primary">
+                        <i class="fas fa-star"></i>
+                        View My Work
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <img src="assets/images/profile.jpg" alt="Adhiraj Ghosal" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card fade-in">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">ML Projects</div>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number">3+</div>
+                <div class="stat-label">Years Learning</div>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number">1+</div>
+                <div class="stat-label">Internships</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">About Me</h2>
+                <p class="section-subtitle fade-in">My journey from curiosity to passion in AI and Machine Learning</p>
+            </div>
+            
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <p>Hi! I'm Adhiraj Ghosal, a 21-year-old Computer Science and Engineering student in my 4th year at Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar. My journey in tech began with a simple curiosity: How can machines learn from data and make decisions like humans — or better?</p>
+                    
+                    <p>That curiosity turned into passion, and today, I'm fully immersed in the world of Machine Learning, Data Science, and Artificial Intelligence. I've always been drawn to problem-solving — whether it's cracking a math puzzle or writing efficient code.</p>
+                    
+                    <p>I've completed my schooling from Springdale High School, Kalyani, and since then, have been on a constant learning path — building multiple projects in the ML and Data Science domains, completing internships (including at LTI Mindtree), and working on real-world datasets.</p>
+                    
+                    <p>When I'm not buried in code or tuning hyperparameters, you'll find me exploring new cities, painting abstract ideas, or diving into books that stretch my imagination. I also enjoy solving problems on LeetCode and connecting with like-minded people who love data and discovery.</p>
+                </div>
+            </div>
+            
+            <div class="personality-grid">
+                <div class="personality-card fade-in">
+                    <div class="personality-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3 class="personality-title">Passionate</h3>
+                    <p class="personality-description">Driven by curiosity and love for innovation in AI/ML</p>
+                </div>
+                
+                <div class="personality-card fade-in">
+                    <div class="personality-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="personality-title">Meticulous</h3>
+                    <p class="personality-description">Attention to detail in every line of code and model</p>
+                </div>
+                
+                <div class="personality-card fade-in">
+                    <div class="personality-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="personality-title">Logical</h3>
+                    <p class="personality-description">Systematic approach to problem-solving and analysis</p>
+                </div>
+                
+                <div class="personality-card fade-in">
+                    <div class="personality-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="personality-title">Diplomatic</h3>
+                    <p class="personality-description">Collaborative mindset for team projects and communication</p>
+                </div>
+                
+                <div class="personality-card fade-in">
+                    <div class="personality-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="personality-title">Thoughtful</h3>
+                    <p class="personality-description">Deep consideration in decision-making and strategy</p>
+                </div>
+                
+                <div class="personality-card fade-in">
+                    <div class="personality-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="personality-title">Creative</h3>
+                    <p class="personality-description">Artistic perspective in painting and innovative solutions</p>
+                </div>
+            </div>
+
+            <!-- Educational Journey -->
+            <div style="margin-top: 4rem;">
+                <div class="section-header">
+                    <h3 class="section-title fade-in">Educational Journey</h3>
+                </div>
+                
+                <div class="experience-card fade-in">
+                    <div class="experience-header">
+                        <div>
+                            <div class="experience-title">Bachelor of Technology - CSE</div>
+                            <div class="experience-company">Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar</div>
+                            <div style="color: var(--text-secondary); margin-top: 0.5rem;">Bhubaneswar, Odisha</div>
+                        </div>
+                        <div class="experience-period">2022 - 2026 | 4th Year</div>
+                    </div>
+                </div>
+                
+                <div class="experience-card fade-in">
+                    <div class="experience-header">
+                        <div>
+                            <div class="experience-title">Higher Secondary Education</div>
+                            <div class="experience-company">Springdale High School (H.S)</div>
+
+                            <div style="color: var(--text-secondary); margin-top: 0.5rem;">Kalyani, West Bengal</div>
+                        </div>
+                        <div class="experience-period">Completed</div>
+                    </div>
+                </div>
+                <div class="experience-card fade-in">
+                    <div class="experience-header">
+                        <div>
+                            <div class="experience-title">Secondary Education</div>
+                            <div class="experience-company">Springdale High School</div>
+                            
+                            <div style="color: var(--text-secondary); margin-top: 0.5rem;">Kalyani, West Bengal</div>
+                        </div>
+                        <div class="experience-period">Completed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- How I See Myself Section -->
+    <section id="vision" class="section vision-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">How I See Myself</h2>
+                <p class="section-subtitle fade-in">My perspective on growth, learning, and building a career in technology</p>
+            </div>
+            
+            <div class="vision-content fade-in">
+                <div class="vision-card">
+                    <div class="vision-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="vision-title">My Vision</h3>
+                    <div class="vision-description">
+                        <p>I see myself as someone who's genuinely passionate about learning and building things with technology. Right now, I'm focused on developing my skills in Machine Learning and Data Science, and I find it exciting to work on projects that can solve real problems.</p>
+                        
+                        <p>I'm still figuring out exactly where I want to go in my career, but I know I want to keep growing, keep learning, and hopefully contribute to projects that make a difference. Whether that's through improving how businesses understand their data or building AI systems that help people in their daily lives.</p>
+                        
+                        <p>I believe in staying humble, being open to feedback, and always being ready to learn something new. The field of AI and ML is changing so fast, and I want to be someone who can adapt and grow with it.</p>
+                        
+                        <p><strong>Looking ahead,</strong> I envision myself as a skilled ML Engineer who bridges the gap between complex algorithms and practical solutions. I want to contribute to developing AI systems that are not just powerful, but also ethical, accessible, and beneficial to society. My goal is to work on cutting-edge projects while mentoring others and contributing to the open-source community that has taught me so much.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Favorite Places & Restaurants Section -->
+    <section id="places" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">My Favorite Campus Spots</h2>
+                <p class="section-subtitle fade-in">Discover the places around KIIT that fuel my creativity, learning, and social connections</p>
+            </div>
+            
+            <div class="places-content fade-in">
+                <div class="map-container">
+                    <img src="assets/images/KIIT.png" alt="KIIT Campus Map" class="campus-map">
+                    
+                    <!-- Interactive Hotspots -->
+                    <div class="hotspot" data-place="central-library" style="top: 25%; left: 45%;">
+                        <div class="hotspot-marker"></div>
+                        <div class="hotspot-tooltip">
+                            <h4>Central Library</h4>
+                            
+                            <div class="tooltip-links">
+                                <a href="https://kiit.ac.in/academics/library/" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-external-link-alt"></i> Library Info
+                                </a>
+                                <a href="https://maps.google.com/?q=KIIT+Library+Bhubaneswar" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-map-marker-alt"></i> Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hotspot" data-place="food-court" style="top: 40%; left: 35%;">
+                        <div class="hotspot-marker"></div>
+                        <div class="hotspot-tooltip">
+                            <h4>Sardarji Restaurant</h4>
+                            <p>My favorite spot for authentic Punjabi flavors is Sardarji Restaurant, where every dish feels like a taste of Punjab.</p>
+                            <div class="tooltip-links">
+                                <a href="https://www.zomato.com/bhubaneswar/sardar-ji-restaurant-patia-bhubaneshwar" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-utensils"></i> Food Options
+                                </a>
+                                <a href="https://www.zomato.com/bhubaneswar/sardar-ji-restaurant-patia-bhubaneshwar/reviews" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-star"></i> Reviews
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hotspot" data-place="computer-center" style="top: 35%; left: 55%;">
+                        <div class="hotspot-marker"></div>
+                        <div class="hotspot-tooltip">
+                            <h4>99 North Restaurant</h4>
+                            <p>A junction of flavors, crafted for every palate.</p>
+                            <div class="tooltip-links">
+                                <a href="https://www.zomato.com/bhubaneswar/patiala-house-patia-bhubaneshwar" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-laptop-code"></i> Order
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hotspot" data-place="cafeteria" style="top: 60%; left: 25%;">
+                        <div class="hotspot-marker"></div>
+                        <div class="hotspot-tooltip">
+                            <h4>Lingaraj Temple</h4>
+                            <p>Lingaraj Temple, the crown jewel of Bhubaneswar, is a majestic 11th-century shrine blending divine aura with stunning Kalinga architecture.</p>
+                            <div class="tooltip-links">
+                                <a href="https://odishatourism.gov.in/content/tourism/en/discover/attractions/temples-monuments/lingaraja-temple.html" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-praying-hands"></i></i> Contact
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hotspot" data-place="Nexus-Esplanade" style="top: 30%; left: 65%;">
+                        <div class="hotspot-marker"></div>
+                        <div class="hotspot-tooltip">
+                            <h4>Nexus-Esplanade</h4>
+                            <p>one-stop destination for shopping, dining, and endless fun.</p>
+                            <div class="tooltip-links">
+                                <a href="https://www.nexusselecttrust.com/nexus-esplanade" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-shopping-bag"></i> Shop Now
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hotspot" data-place="campus-restaurant" style="top: 50%; left: 75%;">
+                        <div class="hotspot-marker"></div>
+                        <div class="hotspot-tooltip">
+                            <h4>Cinepolis</h4>
+                            <p>Not just movies, Cinépolis delivers stories larger than life.</p>
+                            <div class="tooltip-links">
+                                <a href="https://in.bookmyshow.com/cinemas/bhubaneswar/cinepolis-nexus-esplanade-bhubaneswar/buytickets/CNED/20250917" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-film"></i> Book Online
+                                </a>
+                                <a href="https://cinepolisindia.com/" target="_blank" class="tooltip-link">
+                                    <i class="fas fa-info-circle"></i> Info
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="places-description">
+                    <h3>My Happy Places & Favorite Moments</h3>
+                    <p>Somewhere between the aroma of a sizzling dish at my favorite restaurant, the thrill of catching the latest blockbuster at the theater, and the buzz of exploring a vibrant mall, I find my happy place. These are the spots where laughter echoes, memories are made, and time just flies.</p>
+                    
+                    <p>Adding a touch of serenity, visits to temples, parks, and scenic spots give me a chance to pause, reflect, and soak in the beauty around me. Together, these experiences aren’t just places I visit—they’re chapters of joy, adventure, and connection in my life’s story.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Skills & Expertise</h2>
+                <p class="section-subtitle fade-in">Technical expertise and cutting-edge tools I leverage to build intelligent solutions and drive innovation</p>
+            </div>
+
+            <!-- Core Technologies -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem; color: var(--accent-cyan);">Core Technologies</h3>
+                <div class="skills-grid">
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <div class="skill-info">
+                                <h3>Python & Machine Learning</h3>
+                                <div class="skill-percentage">95%</div>
+                            </div>
+                        </div>
+                        <p class="skill-description">Advanced ML algorithms, scikit-learn, NumPy</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+                            <div class="skill-info">
+                                <h3>Data Science & Analytics</h3>
+                                <div class="skill-percentage">90%</div>
+                            </div>
+                        </div>
+                        <p class="skill-description">Pandas, Matplotlib, Statistical modeling</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                            <div class="skill-info">
+                                <h3>Deep Learning & AI</h3>
+                                <div class="skill-percentage">85%</div>
+                            </div>
+                        </div>
+                        <p class="skill-description">TensorFlow, PyTorch, Neural Networks</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <div class="skill-info">
+                                <h3>SQL & Database Management</h3>
+                                <div class="skill-percentage">88%</div>
+                            </div>
+                        </div>
+                        <p class="skill-description">PostgreSQL, MySQL, Data warehousing</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="88"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                            <div class="skill-info">
+                                <h3>Statistical Analysis</h3>
+                                <div class="skill-percentage">92%</div>
+                            </div>
+                        </div>
+                        <p class="skill-description">Hypothesis testing, A/B testing, Inference</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="92"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category fade-in">
+                        <div class="skill-header">
+                            <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                            <div class="skill-info">
+                                <h3>Neural Networks</h3>
+                                <div class="skill-percentage">85%</div>
+                            </div>
+                        </div>
+                        <p class="skill-description">CNNs, RNNs, Deep architectures</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technology Stack -->
+            <div>
+                <h3 style="text-align: center; font-size: 2rem; margin-bottom: 2rem; color: var(--accent-purple);">Technology Stack</h3>
+                <div class="tech-stack">
+                    <div class="tech-item fade-in">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="tech-item fade-in">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Pandas</span>
+                    </div>
+                    <div class="tech-item fade-in">
+                        <i class="fas fa-brain"></i>
+                        <span>TensorFlow</span>
+                    </div>
+                    <div class="tech-item fade-in">
+                        <i class="fas fa-database"></i>
+                        <span>SQL</span>
+                    </div>
+                    <div class="tech-item fade-in">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="tech-item fade-in">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS</span>
+                    </div>
+                    <div class="tech-item fade-in">
+                        <i class="fas fa-code"></i>
+                        <span>Jupyter</span>
+                    </div>
+                    <div class="tech-item fade-in">
+                        <i class="fab fa-docker"></i>
+                        <span>Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Certifications & Achievements</h2>
+                <p class="section-subtitle fade-in">Professional certifications and continuous learning journey</p>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="cert-category fade-in">
+                    <h3 class="cert-category-title">Machine Learning & AI</h3>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Machine Learning</h4>
+                                <p>Issued by: Coursera</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Deep Learning</h4>
+                                <p>Issued by: Infosys Springboard</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Generative AI: Introduction and Applications</h4>
+                                <p>Issued by: Coursera</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Generative AI: Prompt Engineering Basics</h4>
+                                <p>Issued by: Coursera</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Prompt Engineering for ChatGPT</h4>
+                                <p>Issued by: Coursera</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-category fade-in">
+                    <h3 class="cert-category-title">Programming & Development</h3>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <i class="fab fa-python"></i>
+                            <div>
+                                <h4>Python</h4>
+                                <p>Issued by: HackerRank</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-database"></i>
+                            <div>
+                                <h4>SQL (Basic)</h4>
+                                <p>Issued by: HackerRank</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <div>
+                                <h4>Problem Solving (Basic)</h4>
+                                <p>Issued by: HackerRank</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-category fade-in">
+                    <h3 class="cert-category-title">Cloud & Data Platforms</h3>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <i class="fab fa-aws"></i>
+                            <div>
+                                <h4>AWS Cloud Foundations</h4>
+                                <p>Issued by: AWS</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-snowflake"></i>
+                            <div>
+                                <h4>Snowflake</h4>
+                                <p>Issued by: Udemy</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>Data Science</h4>
+                                <p>Issued by: Udemy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-category fade-in">
+                    <h3 class="cert-category-title">Business & Security</h3>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <div>
+                                <h4>Business Analytics for Decision Making</h4>
+                                <p>Issued by: Coursera</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Certified in Cybersecurity (CC)</h4>
+                                <p>Issued by: Udemy (ISC2)</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <h4>Corporate Governance</h4>
+                                <p>Issued by: Coursera</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h4>Business for Good: Corporate Responsibility</h4>
+                                <p>Issued by: Coursera</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section projects-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Experience</h2>
+                <p class="section-subtitle fade-in">Professional journey and internship experiences</p>
+            </div>
+
+            <div class="experience-card fade-in">
+                <div class="experience-header">
+                    <div>
+                        <div class="experience-title">Intern</div>
+                        <div class="experience-company">LTI Mindtree</div>
+                        <div class="experience-period" style="background: var(--accent-cyan); color: var(--bg-primary); margin-top: 1rem; display: inline-block; padding: 0.3rem 0.8rem; border-radius: 15px;">Internship Program</div>
+                    </div>
+                </div>
+                <ul class="experience-achievements">
+                    <li>Designed a Python tool to automate employee onboarding tracking, processing Excel inputs to generate pivot tables with key details</li>
+                    <li>Reduced manual effort by 60-70% through automated data processing workflows</li>
+                    <li>Generated pivot-driven insights for workforce analytics and planning with joining location, salary, and experience data</li>
+                    <li>Gained hands-on experience with enterprise-level data processing and analytics in a professional environment</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+<section id="projects" class="section">
+    <div class="section-container">
+        <div class="section-header">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            <p class="section-subtitle fade-in">Explore my featured projects below to see practical applications of Machine Learning, Data Science, and AI technologies I've worked with during my studies and internships.</p>
+        </div>
+
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+            <button class="filter-btn" data-filter="artificial-intelligence">Artificial Intelligence</button>
+            <button class="filter-btn" data-filter="data-science">Data Science</button>
+            <button class="filter-btn" data-filter="computer-vision">Computer Vision</button>
+            <button class="filter-btn" data-filter="ai-games">AI Games</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Automate Employee Onboarding Tracking -->
+            <div class="project-card fade-in" data-category="data-science machine-learning">
+                <div class="project-image">
+                    <img src="assets/images/employee.webp" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-users"></i>
+
+
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Automate%20Employee%20Onboarding%20Tracking.ipynb" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/My-Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Automate Employee Onboarding Tracking</h3>
+                    <p class="project-description">
+                        Designed a Python tool with LTIMindtree to automate employee onboarding tracking, processing Excel inputs to generate pivot tables with key details for streamlined workforce planning.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Excel Processing</span>
+                        <span class="tech-tag">Data Analytics</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Automate%20Employee%20Onboarding%20Tracking.ipynb" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI-Driven Space Invaders Game -->
+            <div class="project-card fade-in" data-category="artificial-intelligence ai-games">
+                <div class="project-image">
+                    <img src="assets/images/space.png" alt="AI Space Invaders Game" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Space%20Invaders.py" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/My-Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">AI-Driven Space Invaders Game</h3>
+                    <p class="project-description">
+                        Features three dynamic modes: Human vs AI, AI vs AI, and Human-AI Performance Comparison with intelligent AI agents capable of strategic attacks and performance benchmarking.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AI Agents</span>
+                        <span class="tech-tag">Game Development</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Space%20Invaders.py" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie Recommendation System -->
+            <div class="project-card fade-in" data-category="machine-learning data-science">
+                <div class="project-image">
+                    <img src="assets/images/imdb-m.jpeg" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Movie%20Recommender%20System-checkpoint.ipynb" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/My-Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Movie Recommendation System</h3>
+                    <p class="project-description">
+                        Personalized movie recommendation system using collaborative filtering, content-based filtering, and hybrid methods to enhance user experience and discovery.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Collaborative Filtering</span>
+                        <span class="tech-tag">Content-Based</span>
+                        <span class="tech-tag">Machine Learning</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Movie%20Recommender%20System-checkpoint.ipynb" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tic Tac Toe with AI & Voice Control -->
+            <div class="project-card fade-in" data-category="artificial-intelligence ai-games">
+                <div class="project-image">
+
+                    <img src="assets/images/tic_tac_toe.jpeg" alt="Tic Tac Toe AI Game" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/tic%20tac%20toe%20gui.py" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/My-Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Tic Tac Toe with AI & Voice Control</h3>
+                    <p class="project-description">
+                        Interactive game with AI opponent using Minimax strategy and voice-enabled features, allowing players to make moves through voice commands for hands-free experience.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Minimax AI</span>
+                        <span class="tech-tag">Voice Recognition</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/tic%20tac%20toe%20gui.py" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Snake and Ladder Game with AI -->
+            <div class="project-card fade-in" data-category="artificial-intelligence ai-games">
+                <div class="project-image">
+                    <img src="assets/images/game.png" alt="Snake and Ladder AI Game" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-dice"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Snake%20and%20Ladder%20game.ipynb" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/My-Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Snake and Ladder Game with AI</h3>
+                    <p class="project-description">
+                        Interactive board game where players compete against an intelligent AI opponent, with voice commands and audio responses enabling hands-free gameplay.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Voice Integration</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Snake%20and%20Ladder%20game.ipynb" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Titanic Survival Prediction -->
+            <div class="project-card fade-in" data-category="machine-learning data-science">
+                <div class="project-image">
+                    <img src="assets/images/titanic.jpg" alt="Titanic Survival Prediction" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Titanic%20(1).ipynb" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/My-Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Titanic Survival Prediction System</h3>
+                    <p class="project-description">
+                        Machine learning model analyzing passenger data—age, gender, class, and fare—to predict survival outcomes using classification algorithms like Logistic Regression and Decision Trees.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Classification</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/My-Projects/blob/main/Titanic%20(1).ipynb" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scrabble with AI -->
+            <div class="project-card fade-in" data-category="artificial-intelligence ai-games">
+                <div class="project-image">
+                    <img src="assets/images/board.jpg" alt="Scrabble AI Game" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-spell-check"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/Projects/blob/main/Scrabble2.py" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Scrabble with AI</h3>
+                    <p class="project-description">
+                        Python-based word game where human player competes against AI opponent using standard Scrabble rules with intelligent move generation and turn-based experience.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Game Logic</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/Projects/blob/main/Scrabble2.py" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Sudoku Game -->
+            <div class="project-card fade-in" data-category="ai-games">
+
+                <div class="project-image">
+                    <img src="assets/images/sudoku.jpeg" alt="Interactive Sudoku Game" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">>
+                        <i class="fas fa-th"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/Projects/blob/main/sudoku.py" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/Projects" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Interactive Sudoku Game</h3>
+                    <p class="project-description">
+                        Python-based Sudoku game with clean GUI offering interactive puzzle-solving experience with hints, solution validation, built using logic and Tkinter.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Tkinter</span>
+                        <span class="tech-tag">GUI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/Projects/blob/main/sudoku.py" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SecureLife AI Insurance Platform -->
+            <div class="project-card fade-in" data-category="artificial-intelligence computer-vision">
+                <div class="project-image">
+                    <img src="assets/images/family.png" alt="SecureLife AI Insurance Platform" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/life_insurance_system/blob/main/app3.py" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/life_insurance_system" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">SecureLife AI: Inclusive Insurance Platform</h3>
+                    <p class="project-description">
+                        Accessible life insurance platform powered by Artificial Intelligence, built with top-notch security and designed to simplify life insurance management for everyone.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Security</span>
+                        <span class="tech-tag">Insurance Tech</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/life_insurance_system/blob/main/app3.py" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SecureVault Insurance Portal -->
+            <div class="project-card fade-in" data-category="computer-vision artificial-intelligence">
+                <div class="project-image">
+                    <img src="assets/images/secure.png" alt="SecureLife AI Insurance Platform" class="project-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-placeholder" style="display: none;">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://github.com/adhiraj1631/enhanced_insurance_platform/blob/main/app.py" target="_blank" class="btn-primary">View Code</a>
+                        <a href="https://github.com/adhiraj1631/enhanced_insurance_platform" target="_blank" class="btn-secondary">Repository</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">SecureVault Insurance Portal</h3>
+                    <p class="project-description">
+                        Built using OpenCV face detection and Tesseract OCR for automated document processing, biometric verification, and computer vision-based proximity detection for enhanced security.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">Tesseract OCR</span>
+                        <span class="tech-tag">Computer Vision</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/adhiraj1631/enhanced_insurance_platform/blob/main/app.py" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- View All Projects Button -->
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="https://github.com/adhiraj1631" target="_blank" class="btn-primary">
+                <i class="fab fa-github"></i>
+                View All Projects on GitHub
+            </a>
+        </div>
+    </div>
+</section>
+
+    <!-- Demos Section -->
+    <section id="demos" class="section projects-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Interactive Data Science Demos</h2>
+                <p class="section-subtitle fade-in">Real-time visualization of model accuracy and loss during training epochs</p>
+            </div>
+            
+            <!-- ML Training Visualization -->
+            <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 20px; padding: 2rem; margin-bottom: 2rem;">
+                <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">Neural Network Training Progress</h3>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                    <div style="text-align: center; min-width: 120px;">
+                        <div style="font-size: 2rem; font-weight: bold; color: var(--accent-cyan);" id="current-epoch">10</div>
+                        <div style="color: var(--text-secondary);">Current Epoch</div>
+                    </div>
+                    <div style="text-align: center; min-width: 120px;">
+                        <div style="font-size: 2rem; font-weight: bold; color: var(--accent-green);" id="train-accuracy">98.0%</div>
+                        <div style="color: var(--text-secondary);">Training Accuracy</div>
+                    </div>
+                    <div style="text-align: center; min-width: 120px;">
+                        <div style="font-size: 2rem; font-weight: bold; color: var(--accent-purple);" id="val-accuracy">96.0%</div>
+                        <div style="color: var(--text-secondary);">Validation Accuracy</div>
+                    </div>
+                    <div style="text-align: center; min-width: 120px;">
+                        <div style="font-size: 2rem; font-weight: bold; color: var(--accent-pink);" id="train-loss">0.060</div>
+                        <div style="color: var(--text-secondary);">Training Loss</div>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <button class="btn-primary" onclick="startTraining()">
+                        <i class="fas fa-play"></i>
+                        Start Training Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Get In Touch</h2>
+                <p class="section-subtitle fade-in">Let's connect and discuss opportunities in ML, AI, and Data Science</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item fade-in">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>adhirajghosal16@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item fade-in">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 7449965478</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item fade-in">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Bhubaneswar, Odisha, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item fade-in">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/adhiraj-ghosal-58809a262</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form fade-in" id="contactForm">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--text-primary);">Send Me a Message</h3>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                    </div>
+
+                    <button type="button" class="submit-btn" onclick="submitForm()">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                    
+                    <!-- Success message (initially hidden) -->
+                    <div id="successMessage" style="display: none; margin-top: 20px; padding: 15px; background: rgba(78, 205, 196, 0.2); border: 1px solid var(--accent-green); border-radius: 10px; color: var(--accent-green);">
+                        <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <script>
+            function submitForm() {
+                // Get form element
+                const form = document.getElementById('contactForm');
+                
+                // Clear the form
+                form.reset();
+                
+                // Show success message
+                document.getElementById('successMessage').style.display = 'block';
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    document.getElementById('successMessage').style.display = 'none';
+                }, 5000);
+            }
+        </script>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="https://github.com/adhiraj1631" class="social-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/adhiraj-ghosal-58809a262" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://leetcode.com/u/dPJtK4wS6g/" class="social-link" aria-label="LeetCode">
+                    <i class="fas fa-code"></i>
+                </a>
+                <a href="https://www.kaggle.com/adhirajghosal" class="social-link" aria-label="Kaggle">
+                    <i class="fab fa-kaggle"></i>
+                </a>
+                
+                
+            </div>
+            <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                &copy; 2024 Adhiraj Ghosal. All rights reserved.
+            </p>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+                Built with passion for AI and Machine Learning
+            </p>
+        </div>
+    </footer>
+
+    <script src="assets/js/particles.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/main.js"></script>
+    
+    <script>
+        // Demo function for the training visualization
+        function startTraining() {
+            const epochElement = document.getElementById('current-epoch');
+            const trainAccElement = document.getElementById('train-accuracy');
+            const valAccElement = document.getElementById('val-accuracy');
+            const lossElement = document.getElementById('train-loss');
+            
+            let epoch = 1;
+            const maxEpochs = 100;
+            
+            const interval = setInterval(() => {
+                const trainAcc = Math.min(95 + Math.random() * 4, 99.5);
+                const valAcc = Math.min(trainAcc - Math.random() * 2, 98);
+                const loss = Math.max(0.001, 0.5 * Math.exp(-epoch * 0.05) + Math.random() * 0.01);
+                
+                epochElement.textContent = epoch;
+                trainAccElement.textContent = trainAcc.toFixed(1) + '%';
+                valAccElement.textContent = valAcc.toFixed(1) + '%';
+                lossElement.textContent = loss.toFixed(3);
+                
+                epoch++;
+                if (epoch > maxEpochs) {
+                    clearInterval(interval);
+                }
+            }, 100);
+        }
+
+        // Simple fade-in animation for text elements
+        window.addEventListener('load', function() {
+            const textElements = document.querySelectorAll('.hero-text-content > *');
+            textElements.forEach((element, index) => {
+                setTimeout(() => {
+                    element.style.opacity = '0';
+                    element.style.transform = 'translateY(20px)';
+                    element.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                    
+                    setTimeout(() => {
+                        element.style.opacity = '1';
+                        element.style.transform = 'translateY(0)';
+                    }, 100);
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
